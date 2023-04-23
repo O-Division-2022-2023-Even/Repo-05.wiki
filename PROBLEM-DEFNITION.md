@@ -1,10 +1,9 @@
-#1.1PROBLEM DEFNITION
-
+# 1.1PROBLEM DEFNITION
 The objective of this machine is to provide a portable, user-friendly, and semi-automatic labelling or stamping solution that can label or stamp papers automatically, store ink, and refill it automatically. The machine should weigh less than 4kgs and have a size of 2.52.52.5. It should operate on AC current, and there should be provision to detect papers automatically. The stamp size should be 1.5cm (radius), and it should be possible to change the stamp. The frequency of labelling or stamping should be 10 per minute, and the total making cost of the machine should be below 5k. The machine should have an inbuilt mechanism to detect papers automatically and label or stamp them with the required details. It should have a user-friendly interface that allows users to input the number of pages to be stamped. The machine should have an inbuilt ink storage facility that can refill ink automatically, and it should be able to operate continuously for a minimum of 3 hours.
 
 
 
-#1.2QUESTIONS AND ANSWERS
+## 1.2QUESTIONS AND ANSWERS
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
@@ -31,7 +30,7 @@ The objective of this machine is to provide a portable, user-friendly, and semi-
 </body>
 </html>****
 
-#1.3 IDENTIFYING CLIENTS OBJECTIVES
+### 1.3 IDENTIFYING CLIENTS OBJECTIVES
 
 <html>
 <body>
@@ -49,7 +48,7 @@ SI NO | OBJECTIVES
 </body>
 </html>
 
-#1.4 IDENTIFY CONSTRAINTS
+### 1.4 IDENTIFY CONSTRAINTS
 
 <html>
 <body>
@@ -68,7 +67,7 @@ SI NO | CONSTRAINTS
 </body>
 </html>
 
-#1.5 ESTABLISH FUNCTIONS
+### 1.5 ESTABLISH FUNCTIONS
 SI NO | FUNCTIONS
 -- | --
 1 | Detect the papers automatically
