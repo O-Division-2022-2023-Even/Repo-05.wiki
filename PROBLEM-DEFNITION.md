@@ -4,7 +4,7 @@ The objective of this machine is to provide a portable, user-friendly, and semi-
 
 
 
-1.2QUESTIONS AND ANSWERS
+#1.2QUESTIONS AND ANSWERS
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
@@ -31,7 +31,7 @@ The objective of this machine is to provide a portable, user-friendly, and semi-
 </body>
 </html>****
 
-1.3 IDENTIFYING CLIENTS OBJECTIVES
+#1.3 IDENTIFYING CLIENTS OBJECTIVES
 
 <html>
 <body>
@@ -49,7 +49,7 @@ SI NO | OBJECTIVES
 </body>
 </html>
 
-1.4 IDENTIFY CONSTRAINTS
+#1.4 IDENTIFY CONSTRAINTS
 
 <html>
 <body>
@@ -68,7 +68,7 @@ SI NO | CONSTRAINTS
 </body>
 </html>
 
-1.5 ESTABLISH FUNCTIONS
+#1.5 ESTABLISH FUNCTIONS
 SI NO | FUNCTIONS
 -- | --
 1 | Detect the papers automatically
