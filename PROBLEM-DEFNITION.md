@@ -10,21 +10,35 @@ The objective of the stamping machine is to efficiently and accurately stamp mat
 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
-1 | The Machine should be semiautomatic | The machine should be semiautomatic | yes |   |  
-2 | How should the machine be? | Portable | yes  |  |  
-3 | The max weight of the machine? | less than 4kgs |   |   | yes
-4 | What should be the Size of Machine? | 2.5*2.5*2.5 |   |   | yes
-5 | what should be the frequency of labelling or stamping? | 10 per minute |   |   | yes
-6 | should the machine be user friendly? | yes | yes |   |  
-7 | whats is the total making cost of the machine? | below 5k |   |   | yes
-8 | should it detect the papers automatically? | yes |   | yes |  
-9 | what should be the stamp size? | 1.5cm(radius) |   |   | yes
-10 | should there be provision to change the stamp? | yes |   | yes |  
-11 | should it contain inbuilt battery or ac current? | ac current | yes |   |  
-12 | What other feature can be included? | it should store ink and refill automatically |   | yes |  
-13 | How much time should the machine work continously? | minimum 3hrs |   |   | yes
-14 | should it take user inputs?(no of pages to be stamped) | yes |   | yes |  
-15 | should the ink be refilled automatically? | yes | yes |   |  
+1 <html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+|What alignment is required for the material to be stamped?|
+--
+|What should be the weight of the stamping machine?|
+|What is the ideal stamping distance to maintain between successive stamps?|
+|What should be the diameter of the stamped area?|
+|What should be the size of the stamping machine?|
+|What is the maximum material size that can be stamped by the machine?|
+|What is the expected output rate of the machine in terms of stamped material per hour?|
+|What should be the budget for the stamping machine?|
+|What is the desired level of complexity for the stamping machine?|
+|What should be the diameter of punched holes?|
+|How should the material to be stamped be loaded into the machine?|
+|Should the machine be able to detect the material to be stamped automatically?|
+|What power source should the stamping machine use?|
+|What is the backup power source for the stamping machine?|
+|What is the expected duration for the completion of the stamping machine?|
+|Should the stamping machine be portable?|
+|How should the residuals from the stamping process be managed?|
+|What is the expected time it should take to stamp one material item?|
+|Should the stamping machine be automatic or semi-automatic?|
+|Are there any additional features you require from the stamping machine?|
+
+<!--EndFragment-->
+</body>
+</html>
 
 <!--EndFragment-->
 </body>
