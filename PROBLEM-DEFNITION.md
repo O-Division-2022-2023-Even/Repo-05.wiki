@@ -4,87 +4,26 @@ The objective of the stamping machine is to efficiently and accurately stamp mat
 
 
 ## 1.2QUESTIONS AND ANSWERS
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
-  | Questions | Answers | Objective | Function | Constraint
-
-
-|What alignment is required for the material to be stamped?|
-|What should be the weight of the stamping machine?|
-|What is the ideal stamping distance to maintain between successive stamps?|
-|What should be the diameter of the stamped area?|
-|What should be the size of the stamping machine?|
-|What is the maximum material size that can be stamped by the machine?|
-|What is the expected output rate of the machine in terms of stamped material per hour?|
-|What should be the budget for the stamping machine?|
-|What is the desired level of complexity for the stamping machine?|
-|What should be the diameter of punched holes?|
-|How should the material to be stamped be loaded into the machine?|
-|Should the machine be able to detect the material to be stamped automatically?|
-|What power source should the stamping machine use?|
-|What is the backup power source for the stamping machine?|
-|What is the expected duration for the completion of the stamping machine?|
-|Should the stamping machine be portable?|
-|How should the residuals from the stamping process be managed?|
-|What is the expected time it should take to stamp one material item?|
-|Should the stamping machine be automatic or semi-automatic?|
-|Are there any additional features you require from the stamping machine?|
-
-<!--EndFragment-->
-</body>
-</html>
-
-<!--EndFragment-->
-</body>
-</html>****
-
-### 1.3 IDENTIFYING CLIENTS OBJECTIVES
-
-<html>
-<body>
-
-
-SI NO | OBJECTIVES
--- | --
-1 | semiautomatic
-2 | portable
-3 | int refilled automatically
-4 | user friendly
-
-
-<!--EndFragment-->
-</body>
-</html>
-
-### 1.4 IDENTIFY CONSTRAINTS
-
-<html>
-<body>
-
-
-SI NO | CONSTRAINTS
--- | --
-1 | Machine should be less than 4kg weighted
-2 | size of the machine 2.5*2.5*2.5
-3 | frequency of stamping 10 per minute
-4 | Machine should run for minimum 3hrs 
-5 |stamp size is 1.5cm(radius)
-6 | cost of the machine is below 5k
-
-<!--EndFragment-->
-</body>
-</html>
-
-### 1.5 ESTABLISH FUNCTIONS
-SI NO | FUNCTIONS
--- | --
-1 | Detect the papers automatically
-2 | provision to change the stamp
-3 | store ink and refill automatically
-4 | No of pages to be stamped
-
-<!--EndFragment-->
-</body>
-</html>
+|Sl no.| Questions | Answers | Objective | Function | Constraint|
+|------|-----------|---------|-----------|----------|-----------|
+|1| What alignment is required for the material to be stamped?| | | | | 
+|2| What should be the weight of the stamping machine?| | | | |
+|2| What should be the weight of the stamping machine?| | | | | 
+|3| What is the ideal stamping distance to maintain between successive stamps?| | | | | 
+|4| What should be the diameter of the stamped area?| | | | | 
+|5| What should be the size of the stamping machine?| | | | | 
+|6| What is the maximum material size that can be stamped by the machine?| | | | | 
+|7| What is the expected output rate of the machine in terms of stamped material per hour?| | | | | 
+|8| What should be the budget for the stamping machine?| | | | | 
+|9| What is the desired level of complexity for the stamping machine?| | | | | 
+|10| What should be the diameter of punched holes?| | | | | 
+|11| How should the material to be stamped be loaded into the machine?| | | | | 
+|12| Should the machine be able to detect the material to be stamped automatically?| | | | | 
+|13| What power source should the stamping machine use?| | | | | 
+|14| What is the backup power source for the stamping machine?| | | | | 
+|15| What is the expected duration for the completion of the stamping machine?| | | | | 
+|16| Should the stamping machine be portable?| | | | | 
+|17| How should the residuals from the stamping process be managed?| | | | | 
+|18| What is the expected time it should take to stamp one material item?| | | | | 
+|19| Should the stamping machine be automatic or semi-automatic?| | | | | 
+|20| Are there any additional features you require from the stamping machine?| | | | | 
