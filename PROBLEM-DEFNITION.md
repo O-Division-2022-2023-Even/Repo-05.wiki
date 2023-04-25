@@ -9,10 +9,7 @@ The objective of the stamping machine is to efficiently and accurately stamp mat
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
   | Questions | Answers | Objective | Function | Constraint
--- | -- | -- | -- | -- | --
-1 <html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 
 |What alignment is required for the material to be stamped?|
 |What should be the weight of the stamping machine?|
