@@ -2,12 +2,13 @@
 
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety | 9 | - | Datum | - | 0|
-|Ease of use | 7 | + | Datum | - | 0|
-|Portability | 8 | - | Datum | -- | -|
-|Use of standard parts | 5 | 0 | Datum | - | 0|
-|Cost | 4 | 0 | Datum | - | +|
-|Score(+) |   | 7 | 0 | 0 | 4|
-|Score (-) |   | -17 | 0 | -41 | -8|
-|Total |   | -10 | 0 | -41 | -4|
+|Portability|7|-|Datum | + | -|
+|Semi-automatic | 8 | 0 |Datum | - | -|
+|User-friendly | 8 | + | Datum| - | -|
+|Portrait mode of paper | 5 | 0 | Datum | + | -|
+|Aesthetics | 6 | 0 | Datum| 0 | 0|
+|Score(+) | - | 0 | 0 | 2 | 0|
+|Score(-) | - | -15 | 0 | -14 | -15|
+|Total | - | -15 | 0| -12 | -15|
+
 
