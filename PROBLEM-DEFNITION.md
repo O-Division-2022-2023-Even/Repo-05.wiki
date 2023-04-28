@@ -1,5 +1,5 @@
-# 1.1PROBLEM DEFNITION
-Design a semi-automatic stamping machine that is user-friendly, portable, and aesthetically pleasing. The stamping surface should be 4 x 4 inches and fit an A4 size paper. The stamp diameter should be between 1-2 inches, with quick-drying and non-smudging ink loaded using a refillable ink cartridge of maximum capacity 20ml. The machine should detect the presence of the paper and punch only if the paper is correctly aligned, with an adjustable stamping force as per the paper type. The machine should not take more than 10-15 seconds to stamp one full A4 size paper and should be able to stamp 20-30 papers in an hour. The machine should be powered by a direct power supply and have a rechargeable battery as a backup power source. The machine's cost should not exceed 3000rs, with a weight of not more than 3-3.5 kgs and a size not exceeding 2 cubic feet. The bot should indicate when the paper is stamped and the waste container is full, collecting waste (pieces of paper) in a container and dispensing scrap into the container. The machine should be completed within 60 days (2 months).
+# Need Statement:
+The bot should perform one of the following task, punching, labelling, stamping, sticking and packing using different mechanism.
 
 
 
