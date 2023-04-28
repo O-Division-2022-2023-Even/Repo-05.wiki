@@ -1,4 +1,4 @@
-## 1 Team Introduction
+## Team Introduction
 |Sl.no|Name|USN|ROll Number|
 |-----|--------|---|-------|
 |1|Firoz Kiresur|01FE22BCS267|1507|
