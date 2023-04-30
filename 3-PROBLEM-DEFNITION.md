@@ -45,8 +45,7 @@ The bot should perform one of the following task, punching, labelling, stamping,
 |1|Machine should be Semi-automatic|
 |2|Machine should be User-friendly|
 |3|Machine should be Portable|
-|4|Machine should be able to stamp on standard A4 size papers|
-|5|Machine should be Aesthetically beautiful|
+|4|Machine should be Aesthetically beautiful|
 
 # Problem definition version 1.1: 
 Design a user-friendly and aesthetically pleasing semi-automatic paper stamping machine that can easily stamp on standard A4 size papers. The machine should also be portable and capable of stamping 20 papers per minute.
