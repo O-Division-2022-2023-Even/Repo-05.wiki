@@ -1,3 +1,4 @@
+
 |COMPONENTS|FUNCTIONS|SOURCE(LINKS)|
 |----------|---------|-------------|
 |Arduino UNO|As a controller| 
@@ -9,3 +10,7 @@
 | IR led |Transmitter and receiver|
 | Wires and jumpers | For connections|
 |8mm diameter rod 1 meter in length |To support carriage|
+
+![Screenshot_20230430_234035](https://user-images.githubusercontent.com/130491401/235369364-7caf7228-4aac-461a-8251-230713ba8fc1.png)
+![Screenshot_20230430_234051](https://user-images.githubusercontent.com/130491401/235369386-9f3a558c-f2fe-4107-aeb7-0fc1346691a9.png)
+![Screenshot_20230430_234109](https://user-images.githubusercontent.com/130491401/235369414-bea4f99a-e478-4845-a320-c0fa2c573d51.png)
