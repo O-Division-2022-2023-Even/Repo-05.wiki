@@ -13,7 +13,7 @@ The bot should perform one of the following task, punching, labelling, stamping,
 |5|What should be the budget of the bot?|The cost of the bot should not exceed 3000rs.| | |✔|
 |6|What should be the weight of the bot?|It should not weigh more than 3-3.5 kgs.| | |✔|
 |7|What should be the paper size used for stamping?|A4 size paper should be brought into use.| | |✔|
-|8|What quantity of papers should it stamp in 1 hour?|20-30 papers must be stamped.| | |✔|
+|8|What quantity of papers should it stamp in 1 hour?|30-40 papers must be stamped.| | |✔|
 |9|What should be the complexity level of the bot?|It should be user friendly.|✔| | |
 |10|What must be its power source?|Direct power supply.|✔| | |
 |11|What should be its backup power source?|Rechargeable batteries.|✔| | |
@@ -34,7 +34,7 @@ The bot should perform one of the following task, punching, labelling, stamping,
 |Weight of Machine|It should be easy to carry and transportable|
 |No of operations|The machine should work fine for at least 8 to 10 attempts|
 |Cost|Machine should be built with minimum budget|
-|No of papers to be stamped|The machine should be able to stamp 50 papers per minute|
+|No of papers to be stamped|The machine should be able to stamp 40 papers per hour|
 |Materials to be used|Materials used to build, must be non-toxic and light-weight|
 
 
