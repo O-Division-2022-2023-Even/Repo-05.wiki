@@ -23,4 +23,13 @@
 |IR sensor|to sense the paper|
 |Conveyer Belt|For the movement of the paper into the stamping machine and didpensing the paper|
 |LCD Display|Indicating number of paper stamped,refill of ink,process completion|
+#1.3
+# 1.2
+|Components|Functions|Source Links|
+|----------|---------|------------|
+|Arduino UNO or Mega|To control the system|
+|Stepper Motor|For the rotation of mechanical arm|
+|Mechanical Arm| For apllying link on the stamp and then stamping the paper|
+|Switch Button| For on/off the machine|
+|Conveyer Belt|For the movement of the paper into the stamping machine and didpensing the paper|
 
