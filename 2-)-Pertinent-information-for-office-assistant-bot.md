@@ -24,7 +24,6 @@
 |Conveyer Belt|For the movement of the paper into the stamping machine and didpensing the paper|
 |LCD Display|Indicating number of paper stamped,refill of ink,process completion|
 #1.3
-# 1.2
 |Components|Functions|Source Links|
 |----------|---------|------------|
 |Arduino UNO or Mega|To control the system|
