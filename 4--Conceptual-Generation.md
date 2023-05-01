@@ -13,3 +13,7 @@
 |10|Indicate when the ink cartridge needs to be refilled.|
 # 2.2 Function tree
 ![image](https://user-images.githubusercontent.com/130909540/235468006-3b6e2b20-fe0d-4e76-a52c-9a910bef9126.png)
+# 2.3 Morphological chart
+# 2.4 Generated concepts
+## Design 1:
+![image](https://user-images.githubusercontent.com/130909540/235471190-407d3d3e-3ce8-4eef-9aba-c5a6be20b685.png)
