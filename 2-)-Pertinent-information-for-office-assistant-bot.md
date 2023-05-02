@@ -20,12 +20,9 @@
 |Arduino UNO or Mega|To control the system|
 |Stepper Motor|For the rotation of mechanical arm|
 |Mechanical Arm| For apllying link on the stamp and then stamping the paper|
-|IR sensor|to sense the paper|
+|Switch Button| For on/off the machine|
 |Conveyer Belt|For the movement of the paper into the stamping machine and didpensing the paper|
-|LCD Display|Indicating number of paper stamped,refill of ink,process completion|
 
-
-![image](https://user-images.githubusercontent.com/130720944/235571136-fc08fb56-9d9c-4d32-bf82-59debef5a5cf.png)
 
 # 1.3
 |Components|Functions|Source Links|
@@ -33,6 +30,9 @@
 |Arduino UNO or Mega|To control the system|
 |Stepper Motor|For the rotation of mechanical arm|
 |Mechanical Arm| For apllying link on the stamp and then stamping the paper|
-|Switch Button| For on/off the machine|
+|IR sensor|to sense the paper|
 |Conveyer Belt|For the movement of the paper into the stamping machine and didpensing the paper|
+|LCD Display|Indicating number of paper stamped,refill of ink,process completion|
+![image](https://user-images.githubusercontent.com/130720944/235571136-fc08fb56-9d9c-4d32-bf82-59debef5a5cf.png)
+
 
