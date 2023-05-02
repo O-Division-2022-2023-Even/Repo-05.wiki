@@ -55,11 +55,30 @@
 |4 | Casing unit|
 
 
-Indication unit | Paper handling unit | stamp anmd ink handling unit | Casing unit |  
--- | -- | -- | -- | --
-Spatial | √ | √ | √ |  
-Data | √ | √ |   |  
-Material | - | - | - |  
+
+DESIGN   01 |   |   |  
+-- | -- | -- | --
+Paper handling unit | Stamp and ink handling unit | Indication unit | Casing unit
+Spatial | √ | √ | √
+Data | √ | √ | √
+Material | √ | - | -
+  |   |   |  
+  |   |   |  
+Stamp and ink handling unit | Paper handling unit | Indication unit | casing unit
+Spatial | √ | √ | √
+Data | √ | √ |  
+Material | √ | - | -
+  |   |   |  
+Indication unit | Paper handling unit | stamp anmd ink handling unit | Casing unit
+Spatial | √ | √ | √
+Data | √ | √ |  
+Material | - | - | -
+  |   |   |  
+Casing unit | Paper handling unit | Stamp and ink handling unit | Indication unit
+Spatial | √ | √ | √
+Data | √ | √ | -
+Material | - | - | -
+
 
 
 
