@@ -6,29 +6,25 @@ Following the above need statement the bot chosen by our team to develop is 'Sta
 
 
 # 1.1QUESTIONS AND ANSWERS
-|Sl no.| Questions | Answers | Objective | Function | Constraint|
-|------|-----------|---------|-----------|----------|-----------|
-|1|How should the paper be placed on the stamping surface?|The paper should be placed in such a way that it covers the entire stamping surface.|✔| | |
-|2|What should be the size of the stamping surface?|The dimensions of the stamping surface should be 4 x 4 inches.| | |✔|
-|3|Should the bot detect the presence of the paper?|Yes, it should detect the paper.| |✔| |
-|4|What should be the diameter of the stamp?|The diameter of the stamp should be between 1-2 inches.| | |✔|
-|5|What should be the budget of the bot?|The cost of the bot should not exceed 3000rs.| | |✔|
-|6|What should be the weight of the bot?|It should not weigh more than 3-3.5 kgs.| | |✔|
-|7|What should be the paper size used for stamping?|A4 size paper should be brought into use.| | |✔|
-|8|What quantity of papers should it stamp in 1 min?|20 papers must be stamped.| | |✔|
-|9|What should be the complexity level of the bot?|It should be user friendly.|✔| | |
-|10|What must be its power source?|Direct power supply.|✔| | |
-|11|What should be its backup power source?|Rechargeable batteries.|✔| | |
-|12|What about its portability?|It should be portable.|✔| | |
-|13|Duration in which the bot must be completed.|Within 2 months (60 days) the bot must be ready.| | |✔|
-|14|How should the ink be loaded into the bot?|The ink should be loaded into the bot using a refillable ink cartridge.| |✔| |
-|15|What time should it take to stamp one full A4 size paper?|It should not take more than 10-15 seconds.| | |✔|
-|16|Should it be automatic or semi-automatic?|It should be semi-automatic.|✔| | |
-|17|What other features do you expect from this bot?|It should have an adjustable stamping force as per the paper type.|✔| | |
-|18|What should be the size of the bot?|The size of the bot should be compact and not exceed 2 cubic feet.| | |✔|
-|19|What should be the maximum ink capacity of the ink cartridge?|The maximum ink capacity of the ink cartridge should be 20ml.| | |✔|
-|20|What type of ink should be used?|The ink should be quick-drying and non-smudging.| |✔| |
 
+  | Questions | Answers | Objective | Function | Constraint |  
+-- | -- | -- | -- | -- | -- | --
+1 | what purpose should the machine serve? | It should be able to stamp paper |   | ✔ |   |  
+2 | The paper should be feed manually or it should be automated? | It should be automated it should take papers one by one  and stamp them . |   | ✔ |   |  
+3 | Should the bot detect the presence of the paper? | Yes, it should detect the paper. |   | ✔ |   |  
+4 | What should be the diameter of the stamp? | The diameter of the stamp should be between 1-2 inches. |   |   | ✔ |  
+5 | What should be the budget of the bot? | The cost of the bot should not exceed 3000rs. |   |   | ✔ |  
+6 | What should be the weight of the bot? | It should not weigh more than 3-3.5 kgs. |   |   | ✔ |  
+7 | What should be the frequency of stamping(per minute)? | It should atleast stamp 20 or more papers per minute |   |   | ✔ |  
+8 | What should be the complexity of the machine? | It should be user friendly. |   |   |   |  
+9 | What other features are you expecting? | It should be portable. | ✔ |   |   |  
+10 | Duration in which the bot must be completed. | Within 2 months (60 days) the bot must be ready. |   |   | ✔ |  
+11 | Should the ink be stored interally in the machine ? | No,the bot should be able to apply ink to the stamp by using ink pad. |   | ✔ |   |  
+12 | Should it be automatic or semi-automatic? | It should be semi-automatic. | ✔ |   |   |  
+13 | What should be the size of the bot? | The size of the bot should be compact and not exceed 2 cubic feet. |   |   | ✔ |  
+14 | What type of ink should be used? | The ink should be quick-drying and non-smudging. | ✔ |   |   |  
+15 | Should there be provision to change the stamp according to requirement? | yes. |   | ✔ |   |  
+16 | what indications must be done by the machine? | The machine should indicate the number of paper stampped,process completion,machine malfunction etc. |   | ✔ |   |  
 
 # 1.2 Basic survey and requirement:
 |Sl.No|Observation from Surveys|Requirements|
