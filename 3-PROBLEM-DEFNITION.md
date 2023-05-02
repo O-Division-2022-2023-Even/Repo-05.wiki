@@ -67,7 +67,7 @@ Design a user-friendly and aesthetically pleasing semi-automatic paper stamping 
 |-----|---------|
 |1|Stamp the papers|
 |2|Detect the paper|
-|3|The residuals must be collected in a container|
+|3||
 |4|Indicate when the container is filled|
 |5|Indicate after the process completion|
 
