@@ -65,11 +65,13 @@ Design a user-friendly and aesthetically pleasing semi-automatic paper stamping 
 # 1.3 Establish Functions
 |Sl.No|Functions|
 |-----|---------|
-|1|Stamp the papers|
-|2|Detect the paper|
-|3||
-|4|Indicate when the container is filled|
-|5|Indicate after the process completion|
-
+|1|Stamp the paper.|
+|2|Turn on and off mechanism.|
+|3|Detect paper.|
+|4|Roll the paper.|
+|7|Dispense ink onto the stamp using ink pad.|
+|8|Collect the stamped paper.|
+|9|Indicate number of paper stamped.|
+|10|Indicate when the process is completed,machine malfunction etc.|
 # Problem definition version 1.3:
 Design a semi-automatic paper stamping machine that is portable, user friendly, and visually appealing.The cost of the bot must not exceed 3000Rs, it must not weigh more than 3.5 kg, it must stamp at least 20 sheets every minute, and the bot must be completed within two months.Machine should be able to detect and stamp paper cleanly. It should automatically accept papers one at a time, apply ink to the stamp from the ink pad, stamp and roll the paper,with provision to replace stamp and display the number of papers stamped, process completion, and machine malfunction.
