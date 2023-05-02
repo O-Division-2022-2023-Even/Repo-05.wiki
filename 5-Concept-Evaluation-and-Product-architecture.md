@@ -2,12 +2,12 @@
 
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Portability|7|-|Datum | + | -|
-|Semi-automatic | 8 | Datum|0 | - | -|
-|User-friendly | 8 | Datum | _| - | -|
-|Portrait mode of paper | 5 | Datum| 0 | + | -|
-|Aesthetics | 6 | 0| Datum| 0 | 0|
-|Score(+) | - | 0 | 0 | 2 | 0|
+|Portability|7|-| |Datum| -|
+|Semi-automatic | 8 | |0 |Datum | -|
+|User-friendly | 8 | | _| Datum | -|
+|Portrait mode of paper | 5 | | 0 | Datum | -|
+|Aesthetics | 6 | 0| | Datum | 0|
+|Score(+) | - | 0 | 0 |  | 0|
 |Score(-) | - | -15 | 0 | -14 | -15|
 |Total | - | -15 | 0| -12 | -15|
 
