@@ -22,6 +22,9 @@
 |Mechanical Arm| For apllying link on the stamp and then stamping the paper|https://www.bing.com/ck/a?!&&p=cadb302152716e27JmltdHM9MTY4Mjg5OTIwMCZpZ3VpZD0xYzY4YTY1Mi1mNDY3LTY1NDktM2Y0OC1iNTUwZjVjYTY0YzUmaW5zaWQ9NTIyMQ&ptn=3&hsh=3&fclid=1c68a652-f467-6549-3f48-b550f5ca64c5&psq=mechanical+arm&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUm9ib3RpY19hcm0&ntb=1|
 |Switch Button| For on/off the machine|https://www.bing.com/ck/a?!&&p=b82767fda91114a5JmltdHM9MTY4Mjg5OTIwMCZpZ3VpZD0xYzY4YTY1Mi1mNDY3LTY1NDktM2Y0OC1iNTUwZjVjYTY0YzUmaW5zaWQ9NTI1OQ&ptn=3&hsh=3&fclid=1c68a652-f467-6549-3f48-b550f5ca64c5&psq=switch+button&u=a1aHR0cHM6Ly9sZWFybi5zcGFya2Z1bi5jb20vdHV0b3JpYWxzL2J1dHRvbi1hbmQtc3dpdGNoLWJhc2ljcy9hbGw&ntb=1|
 |Conveyer Belt|For the movement of the paper into the stamping machine and didpensing the paper|https://www.bing.com/ck/a?!&&p=cd040f5f768dc730JmltdHM9MTY4Mjg5OTIwMCZpZ3VpZD0xYzY4YTY1Mi1mNDY3LTY1NDktM2Y0OC1iNTUwZjVjYTY0YzUmaW5zaWQ9NTE3NA&ptn=3&hsh=3&fclid=1c68a652-f467-6549-3f48-b550f5ca64c5&u=a1L2ltYWdlcy9zZWFyY2g_cT1jb252ZXlvcitiZWx0JnFwdnQ9Y29udmV5ZXIrYmVsdCZGT1JNPUlHUkU&ntb=1|
+
+![image](https://user-images.githubusercontent.com/130909540/235747793-168b2b86-101a-4e3b-be48-701eb1cc8173.png)
+
 # 1.3
 |Components|Functions|Source Links|
 |----------|---------|------------|
