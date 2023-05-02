@@ -1,6 +1,6 @@
 # PUGH CHART
 
-PUGH CHART**
+5.1 PUGH CHART**
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
 |Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
@@ -14,7 +14,7 @@ PUGH CHART**
 |Score(-) | | 25 | -33 | 0 | -11|    
 |Total | | -25 | -33 | 0 |-6 | 
 
-5.1 JUSTIFICATIONS FOR SCORE GIVEN**
+5.2 JUSTIFICATIONS FOR SCORE GIVEN**
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 |Design No. | Objective | Score Allocated | Justification for the Score |
 |-----------|-----------|-----------------|-----------------------------|
@@ -39,12 +39,12 @@ PUGH CHART**
 ||Use of standard parts | (+) | usage of standard parts are better than datum|
 ||Cost | - | cost of design 4 is higher than the datum because of arm powered can|
 
-## SELECTED DESIGN
+ ## 5.3 SELECTED DESIGN
 ![WhatsApp Image 2023-05-02 at 07 43 47](https://user-images.githubusercontent.com/130720944/235569323-91af97d5-b121-4a78-8e45-86bdb338c9e8.jpg)
-## FUNCTION CLUSTERING
+## 5.4 FUNCTION CLUSTERING
 ![WhatsApp Image 2023-05-02 at 07 58 37](https://user-images.githubusercontent.com/130720944/235569396-18cad886-fe1c-48f3-aa7b-a5319964cb20.jpg)
 
-# Subsystem list
+# 5.5 Subsystem list
 
 |SL. No. | Subsystem|
 |--------|----------|
