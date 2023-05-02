@@ -5,10 +5,10 @@
 |2|Turn on and off mechanism.|
 |3|Detect paper.|
 |4|Roll the paper.|
-|7|Dispense ink onto the stamp.|
+|7|Dispense ink onto the stamp using ink pad.|
 |8|Collect the stamped paper.|
-|9|Indicate when the paper is stamped.|
-|10|Indicate when the ink cartridge needs to be refilled.|
+|9|Indicate number of paper stamped.|
+|10|Indicate when the process is completed,machine malfunction etc.|
 # 2.2 Function tree
 ![image](https://user-images.githubusercontent.com/130909540/235468006-3b6e2b20-fe0d-4e76-a52c-9a910bef9126.png)
 # 2.3 Morphological chart
