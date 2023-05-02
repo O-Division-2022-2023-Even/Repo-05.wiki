@@ -33,11 +33,11 @@ Following the above need statement the bot chosen by our team to develop is 'Sta
 # 1.2 Basic survey and requirement:
 |Sl.No|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
-|Weight of Machine|It should be easy to carry and transportable|
-|No of operations|The machine should work fine for at least 8 to 10 attempts|
-|Cost|Machine should be built with minimum budget|
-|No of papers to be stamped|The machine should be able to stamp 20 papers per min|
-|Materials to be used|Materials used to build, must be non-toxic and light-weight|
+|1|Weight of Machine|It should be easy to carry and transportable|
+|2|No of operations|The machine should work fine for at least 8 to 10 attempts|
+|3|Cost|Machine should be built with minimum budget|
+|4|No of papers to be stamped|The machine should be able to stamp 20 papers per min|
+|5|Materials to be used|Materials used to build, must be non-toxic and light-weight|
 
 
 
