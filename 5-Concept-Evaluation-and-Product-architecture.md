@@ -55,6 +55,13 @@
 |4 | Casing unit|
 
 
+Indication unit | Paper handling unit | stamp anmd ink handling unit | Casing unit |  
+-- | -- | -- | -- | --
+Spatial | √ | √ | √ |  
+Data | √ | √ |   |  
+Material | - | - | - |  
+
+
 
 
 
