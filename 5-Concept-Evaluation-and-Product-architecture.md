@@ -13,6 +13,32 @@ PUGH CHART**
 |Score(+) | | 0 |     0|     0 |5 |    
 |Score(-) | | 25 | -33 | 0 | -11|    
 |Total | | -25 | -33 | 0 |-6 | 
+
+5.1 JUSTIFICATIONS FOR SCORE GIVEN**
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+|Design No. | Objective | Score Allocated | Justification for the Score |
+|-----------|-----------|-----------------|-----------------------------|
+|1| Safety | - | The datum is more safer alternative because it involves relatively simpler mechanism thus reducing chances of harmful incidents|
+||Ease of Use | - | The datum is easier to use because it involves placing the paper and pressing a switch|
+||Portability | -- | The design occupies a lot more space than the datum|
+||Use of standard parts | 0 | Use of parts is similar to the datum|
+||Cost | - | It will be costlier as it uses more material|
+|2 | Safety | - | since gear mechanism is involved its bit difficult.|
+||Ease of Use | - | There is not much force required for doing work.|
+||Portability | - | It is of large size so it cannot be easily carried|
+||Use of standard parts | - | it is a simple construction so no need of standard parts|
+||Cost | - | It is little costly due to more components used in it.|
+|3 | Safety | 0 | Datum|
+||Ease of Use | 0 | Datum|
+||Portability | 0 | Datum|
+||Use of standard parts | 0 | Datum|
+||Cost | 0 | Datum|
+|4 | Safety | 0 | similar to that of datum|
+||Ease of Use | - | It's usability is difficult than datum|
+||Portability | 0 | similar to that of datum|
+||Use of standard parts | (+) | usage of standard parts are better than datum|
+||Cost | - | cost of design 4 is higher than the datum because of arm powered can|
+
 ## SELECTED DESIGN
 ![WhatsApp Image 2023-05-02 at 07 43 47](https://user-images.githubusercontent.com/130720944/235569323-91af97d5-b121-4a78-8e45-86bdb338c9e8.jpg)
 ## FUNCTION CLUSTERING
