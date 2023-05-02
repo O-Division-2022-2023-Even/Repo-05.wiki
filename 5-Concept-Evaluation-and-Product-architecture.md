@@ -7,8 +7,8 @@
 |User-friendly | 8 | -| _| Datum | -|
 |Portrait mode of paper | 5 | 0| 0 | Datum | -|
 |Aesthetics | 6 | 0|- | Datum | 0|
-|Score(+) | - | 0 | 0 |-  | 0|
-|Score(-) | - | -23 | -29| - | -15|
+|Score(+) | - | 0 | 0 |0 | 0|
+|Score(-) | - | -23 | -29| 0 | -15|
 |Total | - | -23 | -29| 0| -28|
 
 ## SELECTED DESIGN
