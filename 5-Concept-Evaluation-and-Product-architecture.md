@@ -5,7 +5,7 @@
 |Portability|7|-| -|Datum| -|
 |Semi-automatic | 8 | -|0 |Datum | -|
 |User-friendly | 8 | -| _| Datum | -|
-|Portrait mode of paper | 5 | 0| 0 | Datum | -|
+|Saftey | 5 | 0| 0 | Datum | -|
 |Aesthetics | 6 | 0|- | Datum | 0|
 |Score(+) | - | 0 | 0 |0 | 0|
 |Score(-) | - | -23 | -29| 0 | -15|
