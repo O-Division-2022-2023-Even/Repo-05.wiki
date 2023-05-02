@@ -2,9 +2,9 @@
 
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Portability|7|-| -|Datum| -|
-|Semi-automatic | 8 | -|0 |Datum | -|
-|User-friendly | 8 | -| _| Datum | -|
+|safety|7|-| -|Datum| -|
+|ease of use | 8 | -|0 |Datum | -|
+|p | 8 | -| _| Datum | -|
 |Saftey | 5 | 0| 0 | Datum | -|
 |Aesthetics | 6 | 0|- | Datum | 0|
 |Score(+) | - | 0 | 0 |0 | 0|
