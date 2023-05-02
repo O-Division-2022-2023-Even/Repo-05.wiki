@@ -17,7 +17,8 @@
 ## Design 1:
 ![image](https://user-images.githubusercontent.com/130909540/235471369-942f20cd-3ebd-4d82-9f08-daa225dfc118.png)
 ## Design 2:
-![WhatsApp Image 2023-05-02 at 07 50 20](https://user-images.githubusercontent.com/130720944/235565775-f709aebd-33d3-4715-af1f-1b241d051618.jpg)
+![image](https://user-images.githubusercontent.com/130909540/235748829-3618c96e-6c14-4cce-b09f-c3e52e0099c9.png)
+
 ## Design 3:
 ![WhatsApp Image 2023-05-02 at 07 43 48](https://user-images.githubusercontent.com/130720944/235565035-cb80a6bd-54ac-4bd8-ba4e-c9e25d99c449.jpg)
 ## Design 4
