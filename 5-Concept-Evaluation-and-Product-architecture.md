@@ -1,16 +1,18 @@
 # PUGH CHART
 
-|Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
-|-----------------|-------|--------|--------|--------|--------|
-|safety|7|-| -|Datum| -|
-|ease of use | 8 | -|0 |Datum | -|
-|p | 8 | -| _| Datum | -|
-|Saftey | 5 | 0| 0 | Datum | -|
-|Aesthetics | 6 | 0|- | Datum | 0|
-|Score(+) | - | 0 | 0 |0 | 0|
-|Score(-) | - | -23 | -29| 0 | -15|
-|Total | - | -23 | -29| 0| -28|
+PUGH CHART**
+-------------------------------------------------------------------------------------------------------------------------------------------------------
 
+|Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+|------------------|---------|----------|----------|----------|----------|
+|safety| 9 | - | -| Datum |0|   
+|ease of use | 7 | - | -  |  Datum | -|  
+|Portability  |8  | -- | - |  Datum | 0|  
+|use of standard parts | 5| 0 | - |  Datum|+ |  
+|cost |4 | - | - |  Datum |- |   
+|Score(+) | | 0 |     0|     0 |5 |    
+|Score(-) | | 25 | -33 | 0 | -11|    
+|Total | | -25 | -33 | 0 |-6 | 
 ## SELECTED DESIGN
 ![WhatsApp Image 2023-05-02 at 07 43 47](https://user-images.githubusercontent.com/130720944/235569323-91af97d5-b121-4a78-8e45-86bdb338c9e8.jpg)
 ## FUNCTION CLUSTERING
