@@ -44,5 +44,16 @@ PUGH CHART**
 ## FUNCTION CLUSTERING
 ![WhatsApp Image 2023-05-02 at 07 58 37](https://user-images.githubusercontent.com/130720944/235569396-18cad886-fe1c-48f3-aa7b-a5319964cb20.jpg)
 
+# Subsystem list
+
+|SL. No. | Subsystem|
+|--------|----------|
+|1 | Paper handling unit|
+|2 | Stamp and Ink handling unit|
+|3 | Indication unit|
+|4 | Casing unit|
+
+
+
 
 
