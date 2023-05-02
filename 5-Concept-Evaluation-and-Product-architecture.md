@@ -41,6 +41,7 @@
 
  ## 5.3 SELECTED DESIGN
 ![WhatsApp Image 2023-05-02 at 07 43 47](https://user-images.githubusercontent.com/130720944/235569323-91af97d5-b121-4a78-8e45-86bdb338c9e8.jpg)
+# PRODUCT ARCHITECTURE
 ## 5.4 FUNCTION CLUSTERING
 ![WhatsApp Image 2023-05-02 at 07 58 37](https://user-images.githubusercontent.com/130720944/235569396-18cad886-fe1c-48f3-aa7b-a5319964cb20.jpg)
 
