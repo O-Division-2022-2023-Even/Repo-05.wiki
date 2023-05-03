@@ -7,12 +7,12 @@
 |------------------|---------|----------|----------|----------|----------|
 |safety| 9 | - | -| Datum |0|   
 |ease of use | 7 | - | -  |  Datum | -|  
-|Portability  |8  | -- | - |  Datum | 0|  
+|Portability  |8  | -- | - |  Datum | -|  
 |use of standard parts | 5| 0 | - |  Datum|+ |  
 |cost |4 | - | - |  Datum |- |   
 |Score(+) | | 0 |     0|     0 |5 |    
-|Score(-) | | 25 | -33 | 0 | -11|    
-|Total | | -25 | -33 | 0 |-6 | 
+|Score(-) | | 25 | -33 | 0 | -19|    
+|Total | | -25 | -33 | 0 |-14 | 
 
 5.2 JUSTIFICATIONS FOR SCORE GIVEN**
 -------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -35,9 +35,9 @@
 ||Cost | 0 | Datum|
 |4 | Safety | 0 | similar to that of datum|
 ||Ease of Use | - | It's usability is difficult than datum|
-||Portability | 0 | similar to that of datum|
+||Portability | - | It is of large size so it cannot be easily carried|
 ||Use of standard parts | (+) | usage of standard parts are better than datum|
-||Cost | - | cost of design 4 is higher than the datum because of arm powered can|
+||Cost | - | cost of design 4 is higher than the datum |
 
  ## 5.3 SELECTED DESIGN
 ![WhatsApp Image 2023-05-03 at 07 07 49](https://user-images.githubusercontent.com/130720944/235819336-a8eee097-250b-4fa8-93bd-62b40eabc759.jpg)
