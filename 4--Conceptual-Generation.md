@@ -12,7 +12,8 @@
 # 2.2 Function tree
 ![image](https://user-images.githubusercontent.com/130909540/235468006-3b6e2b20-fe0d-4e76-a52c-9a910bef9126.png)
 # 2.3 Morphological chart
-![image](https://user-images.githubusercontent.com/130720944/235519333-310e688c-82d6-4e8a-abb1-7439b0d7f48a.png)
+![image](https://user-images.githubusercontent.com/130909540/235879040-d67d226c-2353-4aac-a147-5d3573b2de29.png)
+
 # 2.4 Generated concepts
 ## Design 1:
 ![WhatsApp Image 2023-05-03 at 13 15 21](https://user-images.githubusercontent.com/130720944/235865731-8f880896-bddb-4088-bca8-2c9aceb27ddb.jpg)
