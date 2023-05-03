@@ -16,7 +16,7 @@
 5 | What should be the budget of the bot? | The cost of the bot should not exceed 3000rs. |   |   | ✔ |  
 6 | What should be the weight of the bot? | It should not weigh more than 3-3.5 kgs. |   |   | ✔ |  
 7 | What should be the frequency of stamping(per minute)? | It should atleast stamp 20 or more papers per minute |   |   | ✔ |  
-8 | What should be the complexity of the machine? | It should be user friendly. |   |   |   |  
+8 | What should be the complexity of the machine? | It should be user friendly. | ✔  |   |   |  
 9 | What other features are you expecting? | It should be portable. | ✔ |   |   |  
 10 | Duration in which the bot must be completed. | Within 2 months (60 days) the bot must be ready. |   |   | ✔ |  
 11 | Should the ink be stored interally in the machine ? | No,the bot should be able to apply ink to the stamp by using ink pad. |   | ✔ |   |  
