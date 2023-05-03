@@ -20,7 +20,7 @@
 ![image](https://user-images.githubusercontent.com/130909540/235748829-3618c96e-6c14-4cce-b09f-c3e52e0099c9.png)
 
 ## Design 3:
-![WhatsApp Image 2023-05-02 at 07 43 48](https://user-images.githubusercontent.com/130720944/235565035-cb80a6bd-54ac-4bd8-ba4e-c9e25d99c449.jpg)
+![WhatsApp Image 2023-05-03 at 07 07 49](https://user-images.githubusercontent.com/130720944/235819203-f52e1b63-a99c-45c5-a8f5-06f03123c97e.jpg)
 ## Design 4
 ![WhatsApp Image 2023-05-02 at 07 47 47](https://user-images.githubusercontent.com/130720944/235565461-40004545-346d-4287-ab9e-6922c0cacdcf.jpg)
 
