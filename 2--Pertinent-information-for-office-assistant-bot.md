@@ -42,7 +42,7 @@
 
 
 
-1.1 
+# 1.4 
 |Components|Functions|Links|
 |----------|---------|-----|
 |Disc Cam | The main component of the disc cam mechanism with a specially designed contour that imparts motion to the follower as it rotates| https://www.britannica.com/technology/disk-cam|
@@ -52,6 +52,10 @@
 |Actuator | A component that converts the rotary motion of the motor into linear motion of the stamping die. It can be in the form of a hydraulic cylinder, pneumatic cylinder, or electric actuator.|https://www.progressiveautomations.com/pages/actuators|
 |Stamping Die | The tool used to stamp the material. It is mounted on the actuator and moves up and down as the disc cam rotates.|https://www.iqsdirectory.com/articles/metal-stamping/die-stamping.html|
 |Guide Rails | Components that guide the stamping die as it moves up and down. They ensure that the stamping die moves in a straight line and does not wobble|https://dir.indiamart.com/impcat/guide-rail.html|
+
+
+![WhatsApp Image 2023-05-03 at 13 37 34](https://user-images.githubusercontent.com/130491401/235863771-37e76d13-1568-4b40-a40b-1d3dc4968f99.jpg)
+
 
 
 
