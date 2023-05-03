@@ -15,6 +15,8 @@
 ![image](https://user-images.githubusercontent.com/130909540/235883856-0dd93e2a-06f9-4303-9d18-a0e554dd9b41.png)
 
 # 2.4 Generated concepts
+![image](https://user-images.githubusercontent.com/130909540/235884324-c9ddbad4-21bb-4b9c-8cfe-fcad265aaecd.png)
+
 ## Design 1:
 ![WhatsApp Image 2023-05-03 at 13 15 21](https://user-images.githubusercontent.com/130720944/235865731-8f880896-bddb-4088-bca8-2c9aceb27ddb.jpg)
 ## Design 2:
