@@ -43,10 +43,16 @@
 
 
 1.1 
-
 |Components|Functions|Links|
 |----------|---------|-----|
-|
+|Disc Cam | The main component of the disc cam mechanism with a specially designed contour that imparts motion to the follower as it rotates| https://www.britannica.com/technology/disk-cam|
+|Follower|A component that follows the contour of the disc cam. It can be in the form of a roller, a flat follower, or a needle follower|https://themechanicalengineering.com/cam-and-follower/|
+|Motor | The power source that drives the disc cam mechanism. It can be an electric motor, hydraulic motor, or pneumatic motor.|https://en.wikipedia.org/wiki/Electric_motor|
+|Frame | The structure that supports the various components of the stamping bot. It provides stability and rigidity to the machine.|https://www.aida-global.com/stamping-press-technology/rigid-gap-press-frame/|
+|Actuator | A component that converts the rotary motion of the motor into linear motion of the stamping die. It can be in the form of a hydraulic cylinder, pneumatic cylinder, or electric actuator.|https://www.progressiveautomations.com/pages/actuators|
+|Stamping Die | The tool used to stamp the material. It is mounted on the actuator and moves up and down as the disc cam rotates.|https://www.iqsdirectory.com/articles/metal-stamping/die-stamping.html|
+|Guide Rails | Components that guide the stamping die as it moves up and down. They ensure that the stamping die moves in a straight line and does not wobble|https://dir.indiamart.com/impcat/guide-rail.html|
+
 
 
 
