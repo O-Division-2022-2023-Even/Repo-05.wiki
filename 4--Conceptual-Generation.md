@@ -12,7 +12,7 @@
 # 2.2 Function tree
 ![image](https://user-images.githubusercontent.com/130909540/235468006-3b6e2b20-fe0d-4e76-a52c-9a910bef9126.png)
 # 2.3 Morphological chart
-![image](https://user-images.githubusercontent.com/130909540/235879040-d67d226c-2353-4aac-a147-5d3573b2de29.png)
+![image](https://user-images.githubusercontent.com/130909540/235883856-0dd93e2a-06f9-4303-9d18-a0e554dd9b41.png)
 
 # 2.4 Generated concepts
 ## Design 1:
