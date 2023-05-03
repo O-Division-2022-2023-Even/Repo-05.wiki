@@ -40,7 +40,7 @@
 ||Cost | - | cost of design 4 is higher than the datum because of arm powered can|
 
  ## 5.3 SELECTED DESIGN
-![WhatsApp Image 2023-05-02 at 07 43 47](https://user-images.githubusercontent.com/130720944/235569323-91af97d5-b121-4a78-8e45-86bdb338c9e8.jpg)
+![WhatsApp Image 2023-05-03 at 07 07 49](https://user-images.githubusercontent.com/130720944/235819336-a8eee097-250b-4fa8-93bd-62b40eabc759.jpg)
 # PRODUCT ARCHITECTURE
 ## 5.4 FUNCTION CLUSTERING
 ![WhatsApp Image 2023-05-02 at 07 58 37](https://user-images.githubusercontent.com/130720944/235569396-18cad886-fe1c-48f3-aa7b-a5319964cb20.jpg)
