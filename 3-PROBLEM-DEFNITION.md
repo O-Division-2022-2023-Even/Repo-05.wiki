@@ -1,7 +1,7 @@
 # Need Statement:
-## The bot should perform one of the following task, punching, labelling, stamping, sticking and packing using different mechanism.
+ The bot should perform one of the following task, punching, labelling, stamping, sticking and packing using different mechanism.
 
-## Following the above need statement,the bot chosen by our team to develop is 'STAMPING MACHINE'.
+ Following the above need statement,the bot chosen by our team to develop is 'STAMPING MACHINE'.
 
 
 
