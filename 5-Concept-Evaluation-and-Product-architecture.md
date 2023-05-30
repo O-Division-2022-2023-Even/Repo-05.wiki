@@ -40,7 +40,8 @@
 ||Cost | - | cost of design 4 is higher than the datum |
 
  ## 5.3 SELECTED DESIGN
-![WhatsApp Image 2023-05-03 at 07 07 49](https://user-images.githubusercontent.com/130720944/235819336-a8eee097-250b-4fa8-93bd-62b40eabc759.jpg)
+![WhatsApp Image 2023-05-30 at 23 38 08](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/af193c34-a53a-4363-b913-8f4091566f62)
+
 # PRODUCT ARCHITECTURE
 ## 5.4 FUNCTION CLUSTERING
 ![WhatsApp Image 2023-05-02 at 07 58 37](https://user-images.githubusercontent.com/130720944/235569396-18cad886-fe1c-48f3-aa7b-a5319964cb20.jpg)
