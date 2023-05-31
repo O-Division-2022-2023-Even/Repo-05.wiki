@@ -1,0 +1,31 @@
+# 2D sketches
+![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/30329604-f319-4c92-8dba-ea44d3ba28fa)
+![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/7be2bed0-5958-45fc-aa44-882cf35edee6)
+![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/d572a051-5b33-4b66-8281-0b0c982286ae)
+![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/31fef90f-aa4c-4297-9b12-913c8402a9a9)
+
+
+
+
+# 6.1 Circuit diagram
+![WhatsApp Image 2023-05-30 at 23 37 00](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/055c90dc-2b26-441e-99c1-b6078b06c6c6)
+
+## Flow chart
+![WhatsApp Image 2023-05-31 at 00 09 05](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/c9337cb3-3b45-44a5-b73b-635d33dec2a6)
+
+# 6.2 Circuit diagram
+![WhatsApp Image 2023-05-30 at 23 34 17](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/92183738-05b7-477b-9048-1c87292240b2)
+
+## Flow chart
+![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/bac409ca-13c5-47f3-be99-f57ec9709644)
+
+# 6.3 3D Modeling
+![WhatsApp Image 2023-05-31 at 14 27 15](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/eed1383b-ae6b-4fe8-9146-8d9b668e4422)
+![WhatsApp Image 2023-05-31 at 14 31 42](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/4ac49b24-d25e-4e28-a892-548441dca3ab)
+![WhatsApp Image 2023-05-31 at 14 33 30](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/51c07dd0-f683-474b-ab89-6d7cdb297dfe)
+![WhatsApp Image 2023-05-31 at 14 33 30](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/76ff70e8-1655-46f4-ac07-5e2ee41d3fc4)
+![WhatsApp Image 2023-05-31 at 14 33 30](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/d3078879-1982-4ce6-845f-5a7497a314ee)
+![WhatsApp Image 2023-05-31 at 14 33 32](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/db4e141b-c47b-4d47-a68b-8ffa2cb616d6)
+![WhatsApp Image 2023-05-31 at 14 33 33](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/625184b1-cc6a-485a-984c-c3ce7a9f9489)
+![WhatsApp Image 2023-05-31 at 14 33 35](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/3107d254-050c-4847-bc4a-ea2cdf8a0d18)
+![WhatsApp Image 2023-05-31 at 14 33 52](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/fdfbd847-fc8b-409f-9856-49807861b191)
