@@ -11,27 +11,37 @@
 ![WhatsApp Image 2023-05-30 at 23 37 00](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/055c90dc-2b26-441e-99c1-b6078b06c6c6)
 
 ## Flow chart
-![WhatsApp Image 2023-05-31 at 00 09 05](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/c9337cb3-3b45-44a5-b73b-635d33dec2a6)
+![Screenshot 2023-06-06 070916](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/4805ada1-1933-40d4-b627-24aebd59de68)
 
 # 6.2 Circuit diagram
 ![WhatsApp Image 2023-05-30 at 23 34 17](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/92183738-05b7-477b-9048-1c87292240b2)
 
-## Flow chart
-![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/bac409ca-13c5-47f3-be99-f57ec9709644)
-
 # 6.3 3D Modeling
-![WhatsApp Image 2023-05-31 at 14 27 15](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/eed1383b-ae6b-4fe8-9146-8d9b668e4422)
-![WhatsApp Image 2023-05-31 at 14 31 42](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/4ac49b24-d25e-4e28-a892-548441dca3ab)
-![WhatsApp Image 2023-05-31 at 14 33 30](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/51c07dd0-f683-474b-ab89-6d7cdb297dfe)
-![WhatsApp Image 2023-05-31 at 14 33 30](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/76ff70e8-1655-46f4-ac07-5e2ee41d3fc4)
-![WhatsApp Image 2023-05-31 at 14 33 30](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/d3078879-1982-4ce6-845f-5a7497a314ee)
-![WhatsApp Image 2023-05-31 at 14 33 32](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/db4e141b-c47b-4d47-a68b-8ffa2cb616d6)
-![WhatsApp Image 2023-05-31 at 14 33 33](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/625184b1-cc6a-485a-984c-c3ce7a9f9489)
-![WhatsApp Image 2023-05-31 at 14 33 35](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/3107d254-050c-4847-bc4a-ea2cdf8a0d18)
-![WhatsApp Image 2023-05-31 at 14 33 52](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/fdfbd847-fc8b-409f-9856-49807861b191)
-![WhatsApp Image 2023-05-31 at 14 54 36](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/383a0480-ce53-4da0-ac7d-2cf924435c54)
-![WhatsApp Image 2023-05-31 at 14 57 50](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/6076e00b-3144-43e6-a3bd-2869a5974e17)
-![WhatsApp Image 2023-05-31 at 14 53 21](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/ccac47d5-c467-4f5e-b32f-e25a80ba803d)
+![Screenshot 2023-06-06 063513](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/03fd817c-a36e-4948-b447-cddc9448ccc8)
+
+![Screenshot 2023-06-06 063630](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/fc65dbff-ffa5-47d5-8696-9189f3fce9c4)
+
+![Screenshot 2023-06-06 063716](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/ecc28c19-dd03-408e-bb42-bd49da3f3ca4)
+
+![Screenshot 2023-06-06 064349](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/ccacef29-0106-43c5-9e3e-07bc85b77b66)
+
+![Screenshot 2023-06-06 064526](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/12ff1dac-99a4-4e94-95f1-3b83359b1d0e)
+
+![Screenshot 2023-06-06 064724](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/98efc460-2a84-4f8b-a386-709bd3f4933b)
+
+![Screenshot 2023-06-06 064834](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/51d174ba-5189-4acd-a76e-835bc151ae7a)
+
+![Screenshot 2023-06-06 065035](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/f9c3a8dc-05df-4e67-8dbe-697b445de08f)
+
+![Screenshot 2023-06-06 065258](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/9aa648b0-3480-4a26-b220-11cbaa600a17)
+
+![Screenshot 2023-06-06 065419](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/2ef861b4-0c5d-409f-ad13-5b03642643e1)
+
+![Screenshot 2023-06-06 065505](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/aa545705-90fb-4be5-9b3a-0a89618ac94a)
+
+![Screenshot 2023-06-06 065613](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/049f99ab-bc63-4954-a055-78ba72ca8968)
+
+
 
 # 6.4 Bill of materials
 
