@@ -8,13 +8,9 @@
 
 
 # 6.1 Circuit diagram
-![WhatsApp Image 2023-05-30 at 23 37 00](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/055c90dc-2b26-441e-99c1-b6078b06c6c6)
-
+![Screenshot 2023-06-06 081533](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/85271cc6-2f24-4b29-963a-1b7b517d89d0)
 ## Flow chart
 ![Screenshot 2023-06-06 070916](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/4805ada1-1933-40d4-b627-24aebd59de68)
-
-# 6.2 Circuit diagram
-![WhatsApp Image 2023-05-30 at 23 34 17](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/92183738-05b7-477b-9048-1c87292240b2)
 
 # 6.3 3D Modeling
 ![Screenshot 2023-06-06 063513](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/03fd817c-a36e-4948-b447-cddc9448ccc8)
