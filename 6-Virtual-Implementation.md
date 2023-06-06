@@ -48,21 +48,21 @@
 # 6.4 Bill of materials
 
 
-|Sl.No. | Part Name/ Drawing | specification | Quantity|
--------| ------------------- |  ------------ | --------|
-|1. | Switch              |20mm×20mm            |       |
-2.|Conveyor belt|length-700mm,width-110mm|1|
-3.|Storing unit|120mm×112mm×43mm|1|
-4.|Stamp pad|length-100mm,breadth-100mm|1|
-5.|Roller|length-110m,diameter-20mm|2|
-6.|Link|length-230mm,thickness-3mm|1|
-7.|Crank|diameter-70mm,thickness-3mm|1|
-8.|crank support|60mm×40mm|1|
-9.|DC motor|-|-|
-10.|Base|length-400,breadth-120,height--80mm|1|
-11.|Servo|-|1|
-12.|Stamp|Base-50mm×40mm,handle length-30mm|1|
-13.|crank support base|length-400mm,width-200mm(60×40-cutout)|1|
+|Sl.No. | Part Name/ Drawing | Material |specification | Quantity|
+-------| ------------------- | ----------| ------------ | --------|
+|1. | Switch              |plastic|20mm×20mm            |       |
+2.|Conveyor belt|Rubber|length-700mm,width-110mm|1|
+3.|Storing unit|Acrylic sheet|120mm×112mm×43mm|1|
+4.|Stamp pad|Acrylic sheet|length-100mm,breadth-100mm|1|
+5.|Roller|Nylon Rod|length-110m,diameter-20mm|2|
+6.|Link|Acrylic Sheet|length-230mm,thickness-3mm|1|
+7.|Crank|Acryalic Sheet|diameter-70mm,thickness-3mm|1|
+8.|crank support|Acyalic Sheet|60mm×40mm|1|
+9.|DC motor|-|-|-|
+10.|Base|Foam sheet|length-400,breadth-120,height--80mm|1|
+11.|Servo|-|-|1|
+12.|Stamp|-|Base-50mm×40mm,handle length-30mm|1|
+13.|crank support base|Acyalic sheet|length-400mm,width-200mm(60×40-cutout)|1|
 
 # 6.5
 i)stamp,crank arm ,crank wheel
