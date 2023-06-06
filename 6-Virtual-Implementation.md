@@ -52,6 +52,15 @@
 12.|Stamp|Base-50mm×40mm,handle length-30mm|1|
 13.|crank support base|length-400mm,width-200mm(60×40-cutout)|1|
 
+# 6.5
+i)stamp,crank arm ,crank wheel
+V=(30*40*3)+(230*20*3)+(3.142*(70)^2*3)
+V=63.5cm^3
+m=1.19*63.5
+m=76gm=0.076kg*FOS=0.114kg
+Torque=0.114*23
+=2.6kgcm
+
 # 6.6
 SL.NO | Components | Voltage Specifications | Current Specifications|
 -- | -- | -- | --
