@@ -83,9 +83,21 @@ Torque=0.114*23
 # 6.6
 SL.NO | Components | Voltage Specifications | Current Specifications|
 -- | -- | -- | --
-1 | 1 DC motor | 12V | 300mA|
-2 | 2 IR Sensors | 5V | 80mA|
+1 | 2 DC motor | 12V | 600mA|
+2 | 1 IR Sensors | 5V | 80mA|
 3 | 1 AURDINO MEGA 2560 | 5-12V | 100mA|
-4 | 2 SG 90 Servo motor | 5V | 1400mA|
+4 | 1 SG 90 Servo motor | 5V | 1400mA|
 5 | 1 double channel relay module | 5V | 80mA|
 
+<html>
+<body>
+<!--StartFragment--><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(240, 243, 246); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(10, 12, 16); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Net current requirement=Total current requirement*F.O.S</p>
+
+Adapter voltage | Total current requirement | Net current requirement | Current rating
+-- | -- | -- | --
+12V | 600mA | 660mA | 1A
+5V | 1660mA | 1972mA | 2A
+
+<!--EndFragment-->
+</body>
+</html>
