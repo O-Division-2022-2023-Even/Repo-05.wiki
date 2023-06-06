@@ -52,3 +52,12 @@
 12.|Stamp|Base-50mm×40mm,handle length-30mm|1|
 13.|crank support base|length-400mm,width-200mm(60×40-cutout)|1|
 
+# 6.6
+SL.NO | Components | Voltage Specifications | Current Specifications|
+-- | -- | -- | --
+1 | 1 DC motor | 12V | 300mA|
+2 | 2 IR Sensors | 5V | 80mA|
+3 | 1 AURDINO MEGA 2560 | 5-12V | 100mA|
+4 | 2 SG 90 Servo motor | 5V | 1400mA|
+5 | 1 double channel relay module | 5V | 80mA|
+
