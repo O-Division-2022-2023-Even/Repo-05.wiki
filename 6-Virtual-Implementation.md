@@ -41,7 +41,7 @@
 
 ![Screenshot 2023-06-06 065613](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/049f99ab-bc63-4954-a055-78ba72ca8968)
 
-![WhatsApp Image 2023-05-31 at 14 54 33](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/22731f65-5ad5-49b1-bbe0-fff3081b6816### 
+!Image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/22731f65-5ad5-49b1-bbe0-fff3081b6816
 
 ### FINAL MODEL
 ![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/7bffe67f-b52a-4584-924a-53be85a601f9)
