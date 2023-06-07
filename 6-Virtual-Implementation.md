@@ -83,6 +83,37 @@ Torque=0.114*23
 
 =2.6kgcm
 
+
+Volume=(pi)/4*(55^2 -45^2)mm^2(200)mm
+
+Volume=(pi)/4*10 cm^2 *20 cm
+
+Volume=157.08 cm^3
+
+Mass=Density*Volume
+
+Mass=(1.14 g/cm^3)(157.08 cm^3)
+
+Mass=179.07 g
+
+Force=Mass*Acceleration due to gravity
+
+F=(0.179 kg)(9.8 m/s^2)
+
+F=1.7548 N
+
+Torque=F*r
+
+T=(1.7548)(28)(10^-3)(1.2)
+
+T=0.0589 Nm
+
+T=0.0589*(10.197) kg-cm
+
+T=0.60 kg-cm
+
+DC motor rpm requirement = 1000 rpm
+
 # 6.6
 SL.NO | Components | Voltage Specifications | Current Specifications|
 -- | -- | -- | --
