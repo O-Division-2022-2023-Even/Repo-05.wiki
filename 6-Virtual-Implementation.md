@@ -68,7 +68,7 @@
 12.|Stamp|-|Base-50mm×40mm,handle length-30mm|1|
 13.|crank support base|Acyalic sheet|length-400mm,width-200mm(60×40-cutout)|1|
 
-# 6.5
+# 6.5 Motor sizing
 i)stamp,crank arm ,crank wheel
 
 V=(30*40*3)+(230*20*3)+(3.142*(70)^2*3)
@@ -114,7 +114,7 @@ T=0.60 kg-cm
 
 DC motor rpm requirement = 1000 rpm
 
-# 6.6
+# 6.6 Adaptor sizing
 SL.NO | Components | Voltage Specifications | Current Specifications|
 -- | -- | -- | --
 1 | 2 DC motor | 12V | 600mA|
