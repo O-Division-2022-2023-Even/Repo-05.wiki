@@ -1,7 +1,10 @@
 # 2D sketches
-![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/30329604-f319-4c92-8dba-ea44d3ba28fa)
+![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/926ae55a-1def-48bb-b2e0-6a9219a04d48)
 
-![Screenshot 2023-06-06 105748](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/661dc09a-1a79-4391-a785-64cb9246caa9)
+
+![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/7f88e7e4-8d80-41eb-8a00-a6ac97f90d76)
+![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/f34ec9c0-9d0e-4b81-8f05-8710c99211c1)
+
 ![Screenshot 2023-06-06 105805](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/7d57a60c-b3ba-481f-bedd-420651a4c9f7)
 ![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/31fef90f-aa4c-4297-9b12-913c8402a9a9)
 ![WhatsApp Image 2023-06-06 at 11 01 54](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/e4c8540c-936e-4d30-be1e-3617cbf077d3)
@@ -40,7 +43,8 @@
 
 ![Screenshot 2023-06-06 065613](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/049f99ab-bc63-4954-a055-78ba72ca8968)
 
-!Image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/22731f65-5ad5-49b1-bbe0-fff3081b6816
+![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130909540/82b48ff6-4683-4ae3-b5af-f35b9f0e29a0)
+
 
 ### FINAL MODEL
 ![image](https://github.com/O-Division-2022-2023-Even/Repo-05/assets/130720944/7bffe67f-b52a-4584-924a-53be85a601f9)
@@ -67,7 +71,7 @@
 # 6.5
 i)stamp,crank arm ,crank wheel
 
-V=(30 * 40 *3)+(230 * 20 * 3)+(3.142 * (70)^2 * 3)
+V=(30*40*3)+(230*20*3)+(3.142*(70)^2*3)
 
 V=63.5cm^3
 
